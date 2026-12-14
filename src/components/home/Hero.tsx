@@ -59,7 +59,7 @@ export function Hero() {
         </motion.div>
       </motion.div>
       {/* Legibility scrim: darkens the lower third where the headline sits. */}
-      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(41_35_31/0.45)_0%,rgb(41_35_31/0.05)_30%,rgb(41_35_31/0.15)_55%,rgb(41_35_31/0.7)_100%)]" />
+      <div className="absolute inset-0 bg-[linear-gradient(180deg,rgb(41_35_31/0.5)_0%,rgb(41_35_31/0.08)_28%,rgb(41_35_31/0.3)_52%,rgb(41_35_31/0.82)_100%)]" />
 
       <motion.div
         style={{ y: contentY, opacity: contentOpacity }}
