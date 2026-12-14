@@ -74,12 +74,12 @@ export function Footer() {
           </nav>
         </div>
 
-        <p
+        <div
           aria-hidden
-          className="pointer-events-none mt-20 select-none text-center font-display text-[24vw] leading-[0.75] font-light tracking-tight text-ivory/[0.06] lg:mt-24 lg:text-[18vw]"
+          className="pointer-events-none mt-20 select-none text-center font-display text-[24vw] leading-[0.75] font-light tracking-tight text-ivory/[0.06] before:content-['M'] after:content-['G'] lg:mt-24 lg:text-[18vw]"
         >
-          M<span className="italic">&amp;</span>G
-        </p>
+          <span className="italic before:content-['&']" />
+        </div>
 
         <div className="mt-6 flex flex-col gap-4 border-t border-ivory/15 pt-8 text-[0.7rem] tracking-wide text-ivory/50 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 M&amp;G Furniture. All rights reserved.</p>

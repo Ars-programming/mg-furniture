@@ -72,7 +72,7 @@ export function Newsletter() {
                   </motion.div>
                 ) : (
                   <motion.form key="form" onSubmit={submit} noValidate exit={{ opacity: 0, y: -10 }}>
-                    <label htmlFor={inputId} className="eyebrow mb-3 block text-taupe">
+                    <label htmlFor={inputId} className="eyebrow mb-3 block text-stone">
                       Email address
                     </label>
                     <div className="flex items-center border-b border-espresso focus-within:border-walnut">
@@ -104,7 +104,7 @@ export function Newsletter() {
                     <p id={errorId} className="mt-3 min-h-5 text-xs text-walnut" aria-live="polite">
                       {error}
                     </p>
-                    <p className="text-[0.7rem] text-espresso/50">You can unsubscribe at any time.</p>
+                    <p className="text-[0.7rem] text-espresso/70">You can unsubscribe at any time.</p>
                   </motion.form>
                 )}
               </AnimatePresence>

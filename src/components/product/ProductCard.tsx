@@ -104,7 +104,7 @@ export function ProductCard({
 
       <div className="mt-4 flex flex-col gap-1.5 sm:flex-row sm:items-start sm:justify-between sm:gap-3">
         <div className="min-w-0">
-          <p className="mb-1 text-[0.6rem] font-semibold tracking-[0.2em] text-taupe uppercase">{category}</p>
+          <p className="mb-1 text-[0.6rem] font-semibold tracking-[0.2em] text-stone uppercase">{category}</p>
           <h3 className="font-display text-[1.35rem] leading-tight sm:text-[1.5rem]">
             <Link href={href} className="transition-colors hover:text-walnut">
               {product.name}
