@@ -6,6 +6,15 @@
 
 **Live demo:** [mg-furniture-nine.vercel.app](https://mg-furniture-nine.vercel.app/)
 
+### Lighthouse
+
+| | Performance | Accessibility | Best Practices | SEO |
+| --- | :---: | :---: | :---: | :---: |
+| **Desktop** | 99 | 100 | 100 | 100 |
+| **Mobile** | 98 | 100 | 100 | 100 |
+
+Homepage, measured with [PageSpeed Insights](https://pagespeed.web.dev/analysis/https-mg-furniture-nine-vercel-app/6irs5lo1188o606qhvfth4) (Lighthouse 13.7) on 14 December 2026. Desktop: LCP 0.8 s, CLS 0. Mobile (Moto G Power, slow 4G): LCP 2.0 s, CLS 0. Scores vary slightly between runs.
+
 ![M&G Furniture homepage](docs/screenshots/home.jpg)
 
 M&G Furniture is a portfolio project. It explores how an established international furniture brand would present itself online, with editorial photography, architectural layouts, refined typography and purposeful motion, combined with a complete, working shopping flow that runs entirely in the browser.
