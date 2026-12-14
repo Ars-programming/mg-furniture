@@ -2,6 +2,12 @@
 
 **A premium, frontend-only e-commerce experience for M&G Furniture, a fictional luxury furniture and interior design house.**
 
+[![CI](https://github.com/Ars-programming/mg-furniture/actions/workflows/ci.yml/badge.svg)](https://github.com/Ars-programming/mg-furniture/actions/workflows/ci.yml)
+
+**Live demo:** [mg-furniture-nine.vercel.app](https://mg-furniture-nine.vercel.app/)
+
+![M&G Furniture homepage](docs/screenshots/home.jpg)
+
 M&G Furniture is a portfolio project. It explores how an established international furniture brand would present itself online, with editorial photography, architectural layouts, refined typography and purposeful motion, combined with a complete, working shopping flow that runs entirely in the browser.
 
 > Frontend only: there is no backend, database, authentication, payment processing or contact form. Checkout is intentionally disabled.
@@ -14,6 +20,7 @@ M&G Furniture is a portfolio project. It explores how an established internation
 - [Tech stack](#tech-stack)
 - [Getting started](#getting-started)
 - [Scripts](#scripts)
+- [Testing](#testing)
 - [Project structure](#project-structure)
 - [Design system](#design-system)
 - [Architecture notes](#architecture-notes)
@@ -124,6 +131,21 @@ NEXT_PUBLIC_SITE_URL=https://your-domain.com
 | `npm start` | Serve the production build |
 | `npm run lint` | Run ESLint, failing on any warning |
 | `npm run typecheck` | Generate route types and run the TypeScript compiler |
+| `npm test` | Run the unit tests with Vitest |
+
+---
+
+## Testing
+
+Unit tests live in `tests/` and run with [Vitest](https://vitest.dev/) (`npm test`). The 30 tests cover:
+
+- **Catalogue**: URL filter parsing, category, edit (new, bestsellers, sale), price-range filters and sorting
+- **Search**: matching by name, category, materials, finishes and tags
+- **Product data**: unique ids and slugs, valid prices, colors and images for every product
+- **Cart store**: add, merge, quantity limits, remove, subtotal and persistence
+- **Formatting**: price and dimension helpers
+
+GitHub Actions (`.github/workflows/ci.yml`) runs lint, type check, tests and a production build on every push and pull request to `main`.
 
 ---
 
@@ -194,16 +216,19 @@ Typography uses **Cormorant Garamond** for display headings and **Manrope** for 
 
 ## Screenshots
 
-Screenshots are not committed yet. They will be captured from the live deployment and added to `docs/screenshots/`. Recommended set:
+Captured from the [live deployment](https://mg-furniture-nine.vercel.app/).
 
-| File | View |
+**Finish selection and cart**
+
+![Switching finishes and adding to the cart](docs/screenshots/demo.gif)
+
+| Shop | Product detail |
 | --- | --- |
-| `home.png` | Homepage hero and collections, 1440 px |
-| `shop.png` | Catalogue with filters, 1440 px |
-| `product.png` | Product detail with finish selector, 1440 px |
-| `cart.png` | Cart drawer with items |
-| `about.png` | About page, craftsmanship section |
-| `mobile.png` | Homepage and shop at 390 px |
+| ![Shop catalogue with filters](docs/screenshots/shop.jpg) | ![Product detail with finish selector](docs/screenshots/product.jpg) |
+| **Cart drawer** | **Our story** |
+| ![Cart drawer with items](docs/screenshots/cart.jpg) | ![About page](docs/screenshots/about.jpg) |
+
+<p align="center"><img src="docs/screenshots/mobile.jpg" alt="Homepage on a 390 px phone" width="300"></p>
 
 ---
 
